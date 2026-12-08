@@ -22,7 +22,7 @@ Roblox向けの本格農業シミュレーター。プレイヤーごとに小�
 - `src/ReplicatedStorage/Shared`: クライアントとサーバーで共有する設定・型
 - `src/ServerScriptService`: サーバー側のゲームロジック
 - `src/StarterPlayer`: プレイヤー側の処理
-- `docs/`: 仕様書・設計資料
+- `docs/`: 仕様書・開発資料
 
 ## セットアップ
 
@@ -34,8 +34,13 @@ Roblox向けの本格農業シミュレーター。プレイヤーごとに小�
 
 Rojoの同期対象は `default.project.json` を参照。
 
+## 開発資料
+
+- [ゲーム仕様書](docs/GAME_SPEC.md)
+- [初期アーキテクチャ](docs/ARCHITECTURE.md)
+- [開発手順](docs/DEVELOPMENT.md)
+- [AI共同開発ガイド（ChatGPT・Claude）](docs/AI_COLLABORATION.md)
+
 ## 開発状況
 
 現在は開発基盤の初期化段階。ゲームプレイ機能はまだ実装していない。
-
-詳細は [開発仕様書](docs/GAME_SPEC.md) と [開発手順](docs/DEVELOPMENT.md) を参照。
