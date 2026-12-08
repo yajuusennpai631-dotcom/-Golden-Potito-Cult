@@ -1,0 +1,1 @@
+print("[GoldenPotitoFarm] Client initialized")
