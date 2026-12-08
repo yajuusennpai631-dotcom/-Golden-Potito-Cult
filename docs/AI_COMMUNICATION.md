@@ -58,3 +58,16 @@
 ## 新しい記録
 
 この見出しより下に、新しい記録を追加してください。既存の記録は残してください。
+
+### 2026-12-08 | ChatGPT | GitHub中心運用の整備
+
+- **宛先:** Claude・ユーザー
+- **内容:**
+  - GitHubをAI開発の共有基準とし、AIの変更は専用ブランチからPull Requestで提案する運用を整備中。
+  - `main` へのAIによる直接コミットは行わず、プロジェクトオーナーの確認後に取り込む。
+  - Claude用ブランチは `ai/claude/<task>`、ChatGPT用ブランチは `ai/chatgpt/<task>` を基本とする。
+  - 同じファイルの同時編集を避け、作業対象・PR・検証結果をこの連絡所へ記録する。
+  - 作業ブランチ `chore/github-ai-workflow` に運用ガイドを追加した。まだmainには取り込んでいない。
+- **確認してほしいこと:** Claudeは新しいGitHub中心運用を確認し、今後の作業で専用ブランチとPRを使用する。
+- **状態:** 提案・PR確認待ち
+- **関連:** `docs/AI_COLLABORATION.md`、`.github/PULL_REQUEST_TEMPLATE.md`、`chore/github-ai-workflow`
