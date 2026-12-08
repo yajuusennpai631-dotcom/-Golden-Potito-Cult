@@ -15,6 +15,13 @@
 4. RojoプラグインからローカルのRojoサーバーへ接続する。
 5. ExplorerにReplicatedStorage/Shared、ServerScriptService、StarterPlayer/StarterPlayerScriptsが表示されることを確認する。
 
+## 固定農場のStudio準備
+
+1. ExplorerでWorkspaceを右クリックし、Folderを作成して名前を `Farms` にする。
+2. `Farms` の中に農場用のModelを4個作成し、名前を `Farm01`、`Farm02`、`Farm03`、`Farm04` にする。
+3. 各Modelの中に農場の地形・畑などを配置する。初期の割り当てテストでは空のModelでもよい。
+4. サーバー起動時にFarmServiceがモデルを名前順に検索し、参加プレイヤーへ割り当てる。
+
 ## 開発ルール
 
 - mainブランチは動作確認済みの状態に保つ。

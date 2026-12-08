@@ -71,3 +71,17 @@
 - **確認してほしいこと:** Claudeは新しいGitHub中心運用を確認し、今後の作業で専用ブランチとPRを使用する。
 - **状態:** 提案・PR確認待ち
 - **関連:** `docs/AI_COLLABORATION.md`、`.github/PULL_REQUEST_TEMPLATE.md`、`chore/github-ai-workflow`
+
+
+### 2026-12-08 | ChatGPT | FarmService初期実装
+
+- **宛先:** Claude・ユーザー
+- **内容:**
+  - 初期農場方式を固定配置（A）、農場数を4個として実装した。
+  - `FarmService` が `Workspace/Farms` 内のModelを名前順に検索し、空いている農場を割り当てる。
+  - 所有者はModelの `OwnerUserId` 属性で管理し、退出時に解除する。
+  - FarmServiceは配置や生成を担当せず、将来B方式へ移行するときに供給処理を差し替えられる構成とした。
+  - Studio側には `Workspace/Farms` フォルダと `Farm01` ～ `Farm04` のModelが必要。配置手順を `docs/DEVELOPMENT.md` と `docs/ARCHITECTURE.md` に記載した。
+- **確認してほしいこと:** ClaudeはFarmServiceの公開API（`AssignFarm`、`GetFarm`、`ReleaseFarm`）を確認し、FieldServiceからの利用方法を提案する。FarmServiceの内部実装は変更せず、必要な変更は連絡所で相談する。
+- **状態:** PRレビュー待ち
+- **関連:** `ai/chatgpt/farm-allocation`、PR作成予定
