@@ -2,6 +2,24 @@
   "name": "GoldenPotitoFarm",
   "tree": {
     "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "Farms": {
+        "$className": "Folder",
+        "Farm01": {
+          "$className": "Model"
+        },
+        "Farm02": {
+          "$className": "Model"
+        },
+        "Farm03": {
+          "$className": "Model"
+        },
+        "Farm04": {
+          "$className": "Model"
+        }
+      }
+    },
     "ReplicatedStorage": {
       "$className": "ReplicatedStorage",
       "Shared": {
